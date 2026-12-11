@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images</title>
+    <style>
+        body{
+            background-color: #414141;
+        }
+    </style>
+</head>
+<body>
+    <img src="https://images.unsplash.com/photo-1629019725048-75f3fd5edd1c?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" width="200px" height="250px" alt="Failed to load the image">
+
+    <img src="./Wallpaper.jpg" width="200px" height="250px" alt="Failed to load the image">
+
+    <picture>
+        <source media="(min-width: 650px)" srcset="./Wallpaper.jpg">
+        <source media="(min-width: 460px)" srcset="./Wallpaper.jpg">
+         <img src="./Wallpaper.jpg" width="200px" height="250px" alt="Failed to load the image"
+
+    </picture>
+    
+    <!-- An image map generator -->
+
+    <img src="Wallpaper.jpg" usemap="#image-map">
+
+<map name="image-map">
+    <area onclick="one()" target="" alt="" title="" href="" coords="305,243,843,686" shape="rect">
+    <area onclick="two()" target="" alt="" title="" href="" coords="1212,721,1402,892" shape="rect">
+</map>
+
+<script>
+    function one(){
+        alert("You clicked on one")
+    }
+    function two(){
+        alert("You clicked on two")
+    }
+</script>
+
+
+</body>
+</html>
